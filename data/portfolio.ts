@@ -1,4 +1,5 @@
 import type { CredentialItem } from "@/types/about";
+import type { ContactContent } from "@/types/contact";
 import type { NavItem } from "@/types/navigation";
 import type { ProjectItem } from "@/types/project";
 import type { SocialLink } from "@/types/social";
@@ -18,6 +19,7 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "/", id: "home" },
   { label: "About", href: "/about", id: "about" },
   { label: "Projects", href: "/projects", id: "projects" },
+  { label: "Contact", href: "/contact", id: "contact" },
 ];
 
 export const socialLinks: SocialLink[] = [
@@ -46,8 +48,8 @@ export const heroContent = {
     href: "/projects",
   },
   secondaryCta: {
-    label: "About Me",
-    href: "/about",
+    label: "Contact Me",
+    href: "/contact",
   },
   highlights: [
     {
@@ -156,3 +158,14 @@ export const projectsList: ProjectItem[] = [
     },
   },
 ];
+
+export const contactContent: ContactContent = {
+  eyebrow: "Get in Touch",
+  title: "Contact Me",
+  description:
+    "Feel free to reach out for software development opportunities, backend or full-stack collaboration, or project inquiries.",
+  email: "patelmohammedhasmi@gmail.com",
+  whatsappDisplay: "+91 70968 44859",
+  whatsappNumber: "917096844859",
+  location: "Surat, Gujarat, India",
+};
